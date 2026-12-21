@@ -1,0 +1,21 @@
+addon/doc/*.css
+addon/doc/en/
+# Translation models are large (~600 MB) and are downloaded with
+# tools\download_models.py rather than committed to git.
+addon/models/
+# Runtime pip dependencies bundled into the add-on by
+# tools\copy_runtime_deps.py rather than committed to git.
+addon/libs/
+*_docHandler.py
+*.html
+manifest.ini
+*.mo
+*.pot
+*.py[co]
+*.nvda-addon
+.sconsign.dblite
+/[0-9]*.[0-9]*.[0-9]*.json
+*.egg-info
+
+# Include the current release package in the upload folder.
+!offlineTranslator-1.6.2.nvda-addon

@@ -1,0 +1,15 @@
+# Runtime dependencies of the add-on.
+#
+# These are bundled into the add-on package by tools\copy_runtime_deps.py,
+# because NVDA does not ship them. Only the packages listed in
+# tools\copy_runtime_deps.py are actually copied; the remaining ones are
+# transitive dependencies needed when installing from PyPI.
+#
+# Install with:
+#   py -3.13 -m pip install -r requirements.txt
+
+ctranslate2==4.8.3
+sentencepiece==0.2.2
+
+# Model downloads (both the add-on and tools\download_models.py) use only the
+# Python standard library, so no extra download tooling is required.
